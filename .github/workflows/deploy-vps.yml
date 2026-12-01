@@ -79,6 +79,10 @@ jobs:
           JWT_SECRET=${{ secrets.JWT_SECRET }}
           LLM_COOLDOWN_PERIOD=${{ secrets.LLM_COOLDOWN_PERIOD }}
           PROVIDER_LIST=${{ secrets.PROVIDER_LIST }}
+          OPENAI_BASE_URL=${{ secrets.OPENAI_BASE_URL }}
+          OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL=${{ secrets.OPENAI_MODEL }}
+          OPENAI_ADAPTER=${{ secrets.OPENAI_ADAPTER }}
           OPENROUTER_BASE_URL=${{ secrets.OPENROUTER_BASE_URL }}
           OPENROUTER_API_KEY=${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL=${{ secrets.OPENROUTER_MODEL }}
