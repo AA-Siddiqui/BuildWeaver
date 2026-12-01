@@ -10,7 +10,8 @@ RUN corepack enable
 COPY . .
 
 # Install dependencies
-RUN pnpm install
+RUN apk add --no-cache python3 make g++
+RUN pnpm install --frozen-lockfile
 
 # Build
 RUN pnpm build
